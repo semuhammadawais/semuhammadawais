@@ -1,210 +1,140 @@
 
 <h1 align="center">Muhammad Awais</h1>
 
-<h3 align="center">Junior DevOps & Cloud Engineer | AWS | Linux | Docker | CI/CD</h3>
+<h3 align="center">Junior DevOps & Cloud Engineer</h3>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="https://www.aistackflowhub.com/">Portfolio</a> •
-  <a href="mailto:YOUR_EMAIL">Email</a>
+  Cloud Infrastructure | Linux Administration | Containerization | CI/CD Automation
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-awais-ba34b6247/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://www.aistackflowhub.com/">Portfolio</a> &nbsp;|&nbsp;
+  <a href="mailto:workwithmuhammadawais@gmail.com">Email</a>
 </p>
 
 ---
 
-## About Me
+## Professional Summary
 
-I'm a Software Engineering graduate with a background in full-stack web development and a growing focus on DevOps and Cloud Engineering.
+Software Engineering graduate with professional experience in full-stack application development and practical exposure to cloud infrastructure, Linux administration, and DevOps practices.
 
-I have hands-on experience developing web applications, working with backend services, databases, deployment workflows, and production-oriented software projects. My development experience has helped me understand how applications are built, configured, deployed, and maintained.
+Currently focused on developing expertise in cloud computing, infrastructure provisioning, containerization, CI/CD pipelines, deployment automation, and system monitoring.
 
-I'm now focusing on cloud infrastructure, Linux administration, containerization, CI/CD automation, and infrastructure management.
+Experienced in building and maintaining web applications using modern JavaScript technologies, with practical experience in Docker-based deployment workflows and cloud infrastructure labs.
 
-My current learning and practical experience includes:
+Interested in designing, deploying, and maintaining reliable, scalable, and secure application environments.
 
-- **Cloud Computing:** Working with AWS and Huawei Cloud, including cloud infrastructure, compute services, networking, and deployment.
-- **Linux Administration:** Practicing Linux commands, user and permission management, SSH authentication, process monitoring, and server administration.
-- **Containerization:** Working with Docker to package applications and manage containerized environments.
-- **CI/CD:** Understanding automated build, testing, and deployment workflows using Jenkins and GitHub.
-- **Cloud Infrastructure:** Practicing VPC configuration, subnets, security groups, EC2, load balancing, and Auto Scaling.
-- **Monitoring:** Exploring CloudWatch metrics, alarms, and infrastructure monitoring.
-- **Application Development:** Building full-stack applications using JavaScript, TypeScript, React, Next.js, Node.js, and MongoDB.
+## Core Competencies
 
-I believe my software development background gives me a practical understanding of application architecture and helps me approach infrastructure and deployment challenges from both development and operations perspectives.
-
-I'm continuously improving my skills through hands-on labs, technical projects, and real-world scenarios.
-
----
+| Domain | Technologies |
+|---|---|
+| Cloud Platforms | AWS, Huawei Cloud |
+| Operating Systems | Linux, Ubuntu |
+| Containerization | Docker |
+| CI/CD | Jenkins, GitHub |
+| Orchestration | Kubernetes |
+| Cloud Infrastructure | EC2, VPC, ALB, Auto Scaling, IAM, S3 |
+| Monitoring | Amazon CloudWatch |
+| Version Control | Git, GitHub |
+| Programming | JavaScript, TypeScript |
+| Backend | Node.js, Express.js, REST APIs |
+| Frontend | React.js, Next.js |
+| Databases | MongoDB, MySQL, Firebase |
 
 ## Professional Experience
 
-### DevOps Intern — Antonx
+**DevOps Intern — Antonx**
 
-- Supporting and mentoring students during practical DevOps training activities.
-- Assisting with learning coordination and technical learning environments.
-- Developing practical knowledge of DevOps tools, cloud technologies, and Linux administration.
+- Supporting students through practical learning activities during DevOps training.
+- Assisting with technical learning coordination and student mentoring.
+- Developing practical exposure to cloud infrastructure, Linux, and DevOps technologies.
 
-### Full-Stack Developer — Workcango
-*Remote | September 2025 – January 2026*
+**Full-Stack Developer — Workcango**
 
-- Worked on a SaaS application using React, Next.js, Node.js, Express.js, and MongoDB.
-- Contributed to frontend and backend application development.
-- Worked with Firebase and application integration.
-- Participated in Docker-based deployment and CI/CD workflows.
-- Gained experience working with a remote international development team.
+*September 2025 – January 2026 | Remote*
 
-### Freelance Web Developer — Harbinger AR
+- Contributed to the development of a SaaS application using React, Next.js, Node.js, Express.js, and MongoDB.
+- Developed and maintained frontend and backend application functionality.
+- Worked with Firebase integrations and application services.
+- Participated in Docker-based deployment workflows and CI/CD implementation.
+- Collaborated with an international remote development team.
+
+**Freelance Web Developer — Harbinger AR**
+
 *February 2025 – August 2025*
 
-- Developed and maintained web application features.
-- Worked with modern frontend and backend technologies.
-- Contributed to application functionality and user interface development.
+- Developed web application features and user interfaces.
+- Worked with frontend and backend technologies.
+- Supported application development and maintenance activities.
 
----
+## Selected Projects
 
-## Technical Skills
+### AWS Infrastructure & Automation
 
-### Cloud Platforms
-- Amazon Web Services (AWS)
-- Huawei Cloud
+Practical cloud infrastructure projects focused on deploying, scaling, and monitoring application environments.
 
-### DevOps & Infrastructure
-- Linux
-- Docker
-- Jenkins
-- Kubernetes
-- Git & GitHub
-- CI/CD Pipelines
-- SSH
-- Infrastructure Monitoring
-- CloudWatch
+**Implementation:**
+- VPC and subnet configuration.
+- EC2 provisioning and Linux server administration.
+- Application Load Balancer configuration.
+- Auto Scaling Group implementation.
+- CloudWatch metrics, alarms, and monitoring.
+- CPU utilization testing and automatic instance scaling.
 
-### AWS Services & Concepts
-- EC2
-- VPC
-- Subnets
-- Security Groups
-- Internet Gateway
-- NAT Gateway
-- Application Load Balancer
-- Auto Scaling Groups
-- CloudWatch
-- IAM
-- S3
+**Environment:** AWS, EC2, VPC, ALB, Auto Scaling, CloudWatch, Ubuntu Linux.
 
-### Programming & Development
-- JavaScript
-- TypeScript
-- React.js
-- Next.js
-- Node.js
-- Express.js
-- React Native
-- REST APIs
+### NoteWorkAI
+[GitHub Repository](https://github.com/semuhammadawais/NoteWorkAI)
 
-### Databases & Backend Services
-- MongoDB
-- MySQL
-- Firebase
+An open-source SaaS platform for AI-powered meeting notes, summaries, and task management.
 
-### Development & Deployment Tools
-- Git
-- GitHub
-- MobaXterm
-- VS Code
-- Vercel
-- Postman
-
----
-
-## Featured Projects
-
-### AWS Cloud Infrastructure & DevOps Labs
-
-Hands-on practical projects focused on understanding cloud infrastructure, application availability, scalability, and monitoring.
-
-**Implemented and practiced:**
-
-- Created and configured AWS VPC networks.
-- Designed public and private subnet architectures.
-- Provisioned and connected EC2 instances.
-- Configured Application Load Balancers and target groups.
-- Implemented Auto Scaling Groups.
-- Generated CPU load to test scaling behavior.
-- Monitored EC2 performance using CloudWatch metrics and alarms.
-- Practiced Linux server administration and SSH connectivity.
-
-**Technologies:** AWS, EC2, VPC, ALB, Auto Scaling, CloudWatch, Linux, SSH.
-
-### [NoteWorkAI](https://github.com/semuhammadawais/NoteWorkAI)
-
-An open-source SaaS application for managing meeting notes, generating AI-powered summaries, and organizing tasks.
-
-**Key Features:**
-- AI-powered meeting summaries.
-- Meeting and note management.
-- Task management and Kanban functionality.
+**Implementation:**
+- Full-stack application development.
+- AI-powered meeting summarization.
 - Google Calendar integration.
-- Secure authentication and token encryption.
-- Docker-based application deployment.
+- Authentication and secure token management.
+- Docker-based deployment.
 
-**Technologies:** React, TypeScript, Node.js, Express.js, MongoDB, Docker, Gemini API.
+**Environment:** TypeScript, React, Node.js, Express.js, MongoDB, Docker.
 
-### [AIStackFlowHub](https://www.aistackflowhub.com/)
+### AIStackFlowHub
+[Live Website](https://www.aistackflowhub.com/)
 
-A full-stack platform for discovering AI tools, agents, and automation workflows.
+A full-stack directory platform for discovering AI tools, agents, and workflows.
 
-**Key Features:**
-- AI tools and resources directory.
-- Structured content management.
+**Implementation:**
+- Dynamic content management.
+- MongoDB-backed application architecture.
 - Search engine optimization.
-- Dynamic content backed by MongoDB.
-- Production deployment using Vercel.
+- Application deployment and production hosting.
 
-**Technologies:** Next.js, TypeScript, MongoDB, NextAuth, Vercel.
+**Environment:** Next.js, TypeScript, MongoDB, Vercel.
 
-### [AI-Based Smart School Management System](https://github.com/semuhammadawais/AI-based-smart-School-Management-System)
+### AI-Based Smart School Management System
+[GitHub Repository](https://github.com/semuhammadawais/AI-based-smart-School-Management-System)
 
-My Final Year Project — a mobile-based school management platform designed to connect school administrators, teachers, students, parents, and drivers.
+Final Year Project: A mobile-based school management system with role-based access for administrators, teachers, students, parents, and drivers.
 
-**Key Features:**
-- Five role-based dashboards.
-- Student and academic management.
-- Firebase backend integration.
-- AI-powered functionality.
+**Environment:** React Native, JavaScript, Firebase, AI APIs.
 
-**Technologies:** React Native, JavaScript, Firebase, Gemini API, Groq API.
+## Certifications & Professional Training
 
----
-
-## Certifications & Training
-
-- Huawei Cloud Developer Certification
-- PSEB DevOps Bootcamp — Antonx
+- Huawei Cloud Developer Certification (onsite)
+- PSEB DevOps Bootcamp — Antonx (onsite)
 - Full-Stack Web Development — Udemy
 
----
-
-## GitHub Statistics
+## GitHub Activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=semuhammadawais&show_icons=true&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=semuhammadawais&layout=compact&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=semuhammadawais&hide_border=true" />
-</p>
-
 ---
 
-## Let's Connect
-
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
-  <a href="https://www.aistackflowhub.com/">Portfolio</a> •
-  <a href="mailto:YOUR_EMAIL">Email</a>
-</p>
-
-<p align="center">
-  <i>Building, deploying, automating, and improving reliable software and cloud infrastructure.</i>
+  <a href="https://www.linkedin.com/in/muhammad-awais-ba34b6247/">LinkedIn</a> |
+  <a href="https://www.aistackflowhub.com/">Portfolio</a> |
+  <a href="mailto:workwithmuhammadawais@gmail.com">Email</a>
 </p>
