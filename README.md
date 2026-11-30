@@ -4,103 +4,187 @@
 <h3 align="center">Junior DevOps & Cloud Engineer | AWS | Linux | Docker | CI/CD</h3>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.aistackflowhub.com/">
-    <img src="https://img.shields.io/badge/Portfolio-AIStackFlowHub-111111?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+  <a href="https://www.aistackflowhub.com/">Portfolio</a> •
+  <a href="mailto:YOUR_EMAIL">Email</a>
 </p>
 
 ---
 
 ## About Me
 
-I'm a Software Engineering graduate building my career in **DevOps and Cloud Engineering**, with a background in full-stack development and hands-on experience working with web applications, cloud infrastructure, Linux systems, and deployment workflows.
+I'm a Software Engineering graduate with a background in full-stack web development and a growing focus on DevOps and Cloud Engineering.
 
-- 🎓 BS Software Engineering Graduate
-- ☁️ Learning and building hands-on projects with AWS Cloud
-- 🐧 Working with Linux administration, system management, and troubleshooting
-- 🔄 Practicing CI/CD pipelines and deployment automation
-- 🐳 Working with Docker and containerized applications
-- ⚙️ Exploring Kubernetes, Infrastructure as Code, and cloud-native technologies
-- 💻 Background in MERN stack and full-stack application development
-- 🚀 Focused on building reliable, scalable, and automated infrastructure
+I have hands-on experience developing web applications, working with backend services, databases, deployment workflows, and production-oriented software projects. My development experience has helped me understand how applications are built, configured, deployed, and maintained.
 
-Currently strengthening my DevOps skills through practical labs, cloud projects, and real-world infrastructure scenarios.
+I'm now focusing on cloud infrastructure, Linux administration, containerization, CI/CD automation, and infrastructure management.
+
+My current learning and practical experience includes:
+
+- **Cloud Computing:** Working with AWS and Huawei Cloud, including cloud infrastructure, compute services, networking, and deployment.
+- **Linux Administration:** Practicing Linux commands, user and permission management, SSH authentication, process monitoring, and server administration.
+- **Containerization:** Working with Docker to package applications and manage containerized environments.
+- **CI/CD:** Understanding automated build, testing, and deployment workflows using Jenkins and GitHub.
+- **Cloud Infrastructure:** Practicing VPC configuration, subnets, security groups, EC2, load balancing, and Auto Scaling.
+- **Monitoring:** Exploring CloudWatch metrics, alarms, and infrastructure monitoring.
+- **Application Development:** Building full-stack applications using JavaScript, TypeScript, React, Next.js, Node.js, and MongoDB.
+
+I believe my software development background gives me a practical understanding of application architecture and helps me approach infrastructure and deployment challenges from both development and operations perspectives.
+
+I'm continuously improving my skills through hands-on labs, technical projects, and real-world scenarios.
+
+---
+
+## Professional Experience
+
+### DevOps Intern — Antonx
+
+- Supporting and mentoring students during practical DevOps training activities.
+- Assisting with learning coordination and technical learning environments.
+- Developing practical knowledge of DevOps tools, cloud technologies, and Linux administration.
+
+### Full-Stack Developer — Workcango
+*Remote | September 2025 – January 2026*
+
+- Worked on a SaaS application using React, Next.js, Node.js, Express.js, and MongoDB.
+- Contributed to frontend and backend application development.
+- Worked with Firebase and application integration.
+- Participated in Docker-based deployment and CI/CD workflows.
+- Gained experience working with a remote international development team.
+
+### Freelance Web Developer — Harbinger AR
+*February 2025 – August 2025*
+
+- Developed and maintained web application features.
+- Worked with modern frontend and backend technologies.
+- Contributed to application functionality and user interface development.
 
 ---
 
 ## Technical Skills
 
-### Cloud & Infrastructure
-<p>
-  <img src="https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Huawei_Cloud-Cloud_Platform-C00000?style=for-the-badge&logo=huawei&logoColor=white" />
-</p>
+### Cloud Platforms
+- Amazon Web Services (AWS)
+- Huawei Cloud
 
-### DevOps & Automation
-<p>
-  <img src="https://img.shields.io/badge/Linux-System_Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-Source_Control-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+### DevOps & Infrastructure
+- Linux
+- Docker
+- Jenkins
+- Kubernetes
+- Git & GitHub
+- CI/CD Pipelines
+- SSH
+- Infrastructure Monitoring
+- CloudWatch
 
-### Development
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-Framework-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-Backend-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-Backend_Platform-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
+### AWS Services & Concepts
+- EC2
+- VPC
+- Subnets
+- Security Groups
+- Internet Gateway
+- NAT Gateway
+- Application Load Balancer
+- Auto Scaling Groups
+- CloudWatch
+- IAM
+- S3
+
+### Programming & Development
+- JavaScript
+- TypeScript
+- React.js
+- Next.js
+- Node.js
+- Express.js
+- React Native
+- REST APIs
+
+### Databases & Backend Services
+- MongoDB
+- MySQL
+- Firebase
+
+### Development & Deployment Tools
+- Git
+- GitHub
+- MobaXterm
+- VS Code
+- Vercel
+- Postman
 
 ---
 
 ## Featured Projects
 
-### ☁️ AWS Infrastructure & DevOps Labs
-Hands-on cloud projects focused on infrastructure deployment, networking, compute, load balancing, monitoring, and automation.
+### AWS Cloud Infrastructure & DevOps Labs
 
-- EC2 provisioning and configuration
-- VPC, public/private subnets, and networking
-- Application Load Balancers
-- Auto Scaling Groups
-- CloudWatch monitoring and alarms
-- Linux server administration
+Hands-on practical projects focused on understanding cloud infrastructure, application availability, scalability, and monitoring.
 
-### 📝 [NoteWorkAI](https://github.com/semuhammadawais/NoteWorkAI)
-AI-powered meeting notes and productivity SaaS built with MERN and TypeScript. Includes AI summarization, task management, and application deployment workflows.
+**Implemented and practiced:**
 
-**Tech:** React, TypeScript, Node.js, MongoDB, Docker
+- Created and configured AWS VPC networks.
+- Designed public and private subnet architectures.
+- Provisioned and connected EC2 instances.
+- Configured Application Load Balancers and target groups.
+- Implemented Auto Scaling Groups.
+- Generated CPU load to test scaling behavior.
+- Monitored EC2 performance using CloudWatch metrics and alarms.
+- Practiced Linux server administration and SSH connectivity.
 
-### 🌐 [AIStackFlowHub](https://www.aistackflowhub.com/)
-A Next.js platform for discovering AI tools, agents, and workflows. Built with a structured content system, SEO optimization, and MongoDB integration.
+**Technologies:** AWS, EC2, VPC, ALB, Auto Scaling, CloudWatch, Linux, SSH.
 
-**Tech:** Next.js, React, MongoDB
+### [NoteWorkAI](https://github.com/semuhammadawais/NoteWorkAI)
 
-### 🎓 [AI-Based Smart School Management System](https://github.com/semuhammadawais/AI-based-smart-School-Management-System)
-Final Year Project — a mobile application with role-based dashboards for school administration, teachers, students, parents, and drivers.
+An open-source SaaS application for managing meeting notes, generating AI-powered summaries, and organizing tasks.
 
-**Tech:** React Native, Firebase, JavaScript, AI integrations
+**Key Features:**
+- AI-powered meeting summaries.
+- Meeting and note management.
+- Task management and Kanban functionality.
+- Google Calendar integration.
+- Secure authentication and token encryption.
+- Docker-based application deployment.
 
-### ⚡ [SpeedTest Project](https://github.com/semuhammadawais/speedtestproject)
-A Node.js-based application for testing network speed.
+**Technologies:** React, TypeScript, Node.js, Express.js, MongoDB, Docker, Gemini API.
 
-**Tech:** Node.js, JavaScript
+### [AIStackFlowHub](https://www.aistackflowhub.com/)
+
+A full-stack platform for discovering AI tools, agents, and automation workflows.
+
+**Key Features:**
+- AI tools and resources directory.
+- Structured content management.
+- Search engine optimization.
+- Dynamic content backed by MongoDB.
+- Production deployment using Vercel.
+
+**Technologies:** Next.js, TypeScript, MongoDB, NextAuth, Vercel.
+
+### [AI-Based Smart School Management System](https://github.com/semuhammadawais/AI-based-smart-School-Management-System)
+
+My Final Year Project — a mobile-based school management platform designed to connect school administrators, teachers, students, parents, and drivers.
+
+**Key Features:**
+- Five role-based dashboards.
+- Student and academic management.
+- Firebase backend integration.
+- AI-powered functionality.
+
+**Technologies:** React Native, JavaScript, Firebase, Gemini API, Groq API.
 
 ---
 
-## GitHub Analytics
+## Certifications & Training
+
+- Huawei Cloud Developer Certification
+- PSEB DevOps Bootcamp — Antonx
+- Full-Stack Web Development — Udemy
+
+---
+
+## GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=semuhammadawais&show_icons=true&hide_border=true" />
@@ -116,17 +200,11 @@ A Node.js-based application for testing network speed.
 ## Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.aistackflowhub.com/">
-    <img src="https://img.shields.io/badge/Website-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+  <a href="https://www.aistackflowhub.com/">Portfolio</a> •
+  <a href="mailto:YOUR_EMAIL">Email</a>
 </p>
 
 <p align="center">
-  <i>Building my expertise in cloud infrastructure, automation, and reliable deployment systems.</i>
+  <i>Building, deploying, automating, and improving reliable software and cloud infrastructure.</i>
 </p>
